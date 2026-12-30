@@ -1,6 +1,6 @@
 // ذاكرة التخزين المؤقت لخريطة فرقة الشادو
 // لو غيّرت صور الخرائط في maps غيّر رقم النسخة (v1 إلى v2) عشان يحمّلها الكل من جديد
-const V = 'gta-map-v2';
+const V = 'gta-map-v3';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('gta-map-') && k !== V) await caches.delete(k);
